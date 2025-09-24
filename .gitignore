@@ -7,9 +7,11 @@
 
 # testing
 /coverage
+/src/data
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
